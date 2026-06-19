@@ -1,0 +1,10 @@
+@startuml
+title This is a title
+
+Alice -> Bob : createNewPerson()
+Bob -> Bob : verifyPersonName()
+Alice <-- Bob : Person
+note over Bob : Click Help menu for **instructions** and **examples**
+Bob -> "3) Double click to edit text" : non-instantaneous message
+
+@enduml
